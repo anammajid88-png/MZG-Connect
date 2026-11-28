@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project — MZG Connect</title>
+  <meta name="theme-color" content="#F97316">
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PROJECT DETAILS TEMPLATE
+     Yeh ek hi page har project ke liye kaam karta hai.
+     Address: project.html?id=<project-id>
+     Content js/projects-data.js se aata hai — yahan kuch edit karne ki zaroorat nahi. -->
+
+<header class="header">
+  <nav class="container nav" aria-label="Main">
+    <a href="index.html" class="brand" aria-label="MZG Connect home"><img src="assets/logo.webp" alt="MZG Connect — Digital Muzaffargarh Initiative"></a>
+    <ul class="nav-links">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#about">About Us</a></li>
+      <li><a href="index.html#team">Our Team</a></li>
+      <li><a href="index.html#projects" class="active">Our Projects</a></li>
+      <li><a href="index.html#business">Business Connect</a></li>
+      <li><a href="index.html#mission">Our Mission</a></li>
+      <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="projectRoot"></main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="lb-btn lb-close" aria-label="Close"></button>
+  <button class="lb-btn lb-prev" aria-label="Previous"></button>
+  <img alt="">
+  <button class="lb-btn lb-next" aria-label="Next"></button>
+  <div class="cap"></div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="f-bottom" style="border:0;padding:0">
+      <span>© <span class="year"></span> MZG Connect · Digital Muzaffargarh Initiative</span>
+      <a href="index.html#projects">← All projects</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site-config.js"></script>
+<script src="js/projects-data.js"></script>
+<script src="js/components.js"></script>
+<script src="js/project-page.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
