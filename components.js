@@ -1,7 +1,7 @@
 /* =====================================================================
    MZG CONNECT — Reusable components
    (Is file ko edit karne ki zaroorat nahi — projects ke liye
-    sirf js/projects-data.js edit karein.)
+    sirf projects-data.js edit karein.)
    ===================================================================== */
 (function () {
   const ICONS = {
@@ -25,7 +25,8 @@
     const k = String(s || "").toLowerCase();
     if (k.includes("complet") || k.includes("live") || k.includes("launch")) return "completed";
     if (k.includes("progress") || k.includes("develop") || k.includes("beta")) return "in-progress";
-    if (k.includes("plan") || k.includes("soon")) return "planned";
+    if (k.includes("soon")) return "in-progress";
+    if (k.includes("plan")) return "planned";
     return "other";
   }
 

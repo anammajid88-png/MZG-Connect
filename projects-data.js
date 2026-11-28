@@ -1,4 +1,23 @@
 /* =====================================================================
+   MZG CONNECT — Contact & social links
+   Yahan apni asal contact details likhein. Jo khaali ("") rahe,
+   woh website par nahi dikhega.
+   ===================================================================== */
+window.MZG_SITE = {
+  email: "",          // e.g. "hello@mzgconnect.com"  → contact form isi par email bhejega
+  whatsapp: "",       // e.g. "+923001234567"         → email na ho to form WhatsApp kholega
+  phone: "",          // e.g. "+92 300 1234567"
+  location: "Muzaffargarh, Punjab, Pakistan",
+  social: {
+    facebook: "",
+    instagram: "",
+    linkedin: "",
+    youtube: "",
+    tiktok: ""
+  }
+};
+
+/* =====================================================================
    MZG CONNECT — PROJECTS DATA
    ---------------------------------------------------------------------
    Yahi ek file hai jise edit kar ke aap projects add / update karte hain.
@@ -10,6 +29,7 @@
      khud hi chhupa degi — kuch toot-ta nahi.
 
    Full guide: README.md
+   (Contact details upar MZG_SITE mein, projects neeche MZG_PROJECTS mein.)
    ===================================================================== */
 
 window.MZG_PROJECTS = [
@@ -19,15 +39,16 @@ window.MZG_PROJECTS = [
     id: "lms-al-madaris",                 // URL ke liye unique naam (small letters, dashes). Page: project.html?id=lms-al-madaris
     name: "LMS Al-Madaris",
     category: "Islamic Learning Management System",
-    status: "",                           // "Completed" | "In Progress" | "Planned" | "" (khaali = badge nahi dikhega)
+    status: "Coming Soon",                // "Completed" | "In Progress" | "Coming Soon" | "" (khaali = badge nahi dikhega)
     featured: true,                       // true = homepage par bara "Featured" card
 
     /* ---------- TEXT ---------- */
     shortDescription:
-      "An Islamic Learning Management System developed by the MZG Connect team.",
+      "An Islamic Learning Management System currently under development by the MZG Connect team. Coming soon.",
     description: [
       // Har paragraph alag line mein, quotes ke andar. Project ki asal tafseelat yahan likhein.
-      "LMS Al-Madaris is an Islamic Learning Management System developed by the MZG Connect team as part of the Digital Muzaffargarh Initiative."
+      "LMS Al-Madaris is an Islamic Learning Management System being developed by the MZG Connect team as part of the Digital Muzaffargarh Initiative.",
+      "The project is currently under development. Full details, features and screenshots will be shared here once it launches."
     ],
     problem: "",                          // Kis masle ko hal kiya? (khaali = section hidden)
     solution: "",                         // Team ne kya hal banaya?
@@ -36,10 +57,10 @@ window.MZG_PROJECTS = [
     ],
 
     /* ---------- IMAGES ---------- */
-    // Images ko assets/projects/<id>/ folder mein rakhein.
-    cover: "",                            // e.g. "assets/projects/lms-al-madaris/cover.webp"  (khaali = branded placeholder)
+    // Images ko baqi files ke saath repository ke main folder mein upload karein (koi folder nahi).
+    cover: "",                            // e.g. "lms-al-madaris-cover.webp"  (khaali = branded placeholder)
     screenshots: [
-      // { src: "assets/projects/lms-al-madaris/dashboard.webp", caption: "Admin dashboard" },
+      // { src: "lms-al-madaris-dashboard.webp", caption: "Admin dashboard" },
     ],
 
     /* ---------- TEAM & TECH ---------- */
