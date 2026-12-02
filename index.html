@@ -6,11 +6,18 @@
   <title>MZG Connect — Connecting Ideas. Creating Digital Impact.</title>
   <meta name="description" content="MZG Connect — a Digital Muzaffargarh Initiative connecting local businesses, educational institutions and talented youth through technology and digital collaboration.">
   <meta name="theme-color" content="#F97316">
+  <meta name="keywords" content="MZG Connect, Digital Muzaffargarh, Muzaffargarh businesses, local business directory Muzaffargarh, Discover Local Support Local">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MZG Connect — Discover Local. Support Local.">
+  <meta property="og:description" content="A Digital Muzaffargarh Initiative connecting local businesses, institutions and talented youth.">
+  <meta property="og:image" content="hero-muzaffargarh.webp">
+  <link rel="preload" as="image" href="hero-muzaffargarh.webp" type="image/webp">
   <link rel="icon" href="logo.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="upgrade.css">
 </head>
 <body>
 
@@ -20,10 +27,11 @@
     <a href="#home" class="brand" aria-label="MZG Connect home"><img src="logo.webp" alt="MZG Connect — Digital Muzaffargarh Initiative"></a>
     <ul class="nav-links">
       <li><a href="#home">Home</a></li>
+      <li><a href="#directory">Businesses</a></li>
+      <li><a href="#store">Featured Store</a></li>
       <li><a href="#about">About Us</a></li>
       <li><a href="#team">Our Team</a></li>
       <li><a href="#projects">Our Projects</a></li>
-      <li><a href="#business">Business Connect</a></li>
       <li><a href="#mission">Our Mission</a></li>
       <li><a href="#contact" class="nav-cta">Contact</a></li>
     </ul>
@@ -33,16 +41,28 @@
 
 <main>
 <!-- ================= HERO ================= -->
-<section class="hero" id="home">
+<section class="hero hero--photo" id="home">
+  <div class="hero-bg" aria-hidden="true"><img src="hero-muzaffargarh.webp" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="container hero-grid">
     <div>
       <span class="hero-badge reveal"><span class="dot"></span>Digital Muzaffargarh Initiative</span>
       <h1 class="reveal d1">MZG <span class="accent">CONNECT</span></h1>
+      <p class="urdu-hero reveal d1" lang="ur" dir="rtl">ڈیجیٹل مظفرگڑھ</p>
       <p class="tagline reveal d2">Connecting Ideas. Creating Digital Impact.</p>
+      <p class="urdu-tag reveal d2" lang="ur" dir="rtl">ہمارا شہر، ہماری پہچان</p>
       <p class="lead reveal d2">Empowering local businesses, educational institutions and youth through technology, creativity and digital collaboration.</p>
+      <form class="hero-search reveal d2" id="heroSearch" role="search" autocomplete="off" onsubmit="return false">
+        <label for="bizSearch" class="sr-only">Search local businesses</label>
+        <svg class="hs-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="bizSearch" type="search" placeholder="Search local businesses in Muzaffargarh..." aria-controls="searchResults" aria-expanded="false" autocomplete="off">
+        <button type="button" class="hs-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
+        <ul class="search-results" id="searchResults" role="listbox" hidden></ul>
+      </form>
       <div class="hero-actions reveal d3">
-        <a href="#projects" class="btn btn-primary">Explore Our Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="#directory" class="btn btn-primary">Explore Businesses <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="#projects" class="btn btn-outline">Explore Our Projects</a>
         <a href="#contact" class="btn btn-outline">Connect With Us</a>
       </div>
     </div>
@@ -63,6 +83,30 @@
     </div>
   </div>
   <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- ================= CINEMATIC SLIDER (headings editable here) ================= -->
+<section class="cine" id="slider" aria-roledescription="carousel" aria-label="MZG Connect highlights">
+  <div class="cine-track">
+    <article class="cs is-active" aria-roledescription="slide" aria-label="1 of 4">
+      <img class="cs-bg" src="hero-muzaffargarh.webp" alt="" loading="lazy" decoding="async">
+      <div class="cs-body"><span class="cs-k">01 · Discover</span><h2>Discover Muzaffargarh</h2><p class="cs-ur" lang="ur" dir="rtl">ہمارا شہر، ہماری پہچان</p><p>Explore the local businesses and creators that give our city its character.</p><a class="btn btn-primary" href="#directory">Explore Businesses</a></div>
+    </article>
+    <article class="cs" aria-roledescription="slide" aria-label="2 of 4">
+      <img class="cs-bg" src="slide-gourmet-foods.webp" alt="" loading="lazy" decoding="async">
+      <div class="cs-body"><span class="cs-k">02 · Support</span><h2>Support Local Businesses</h2><p>Every local purchase helps a Muzaffargarh family business grow.</p><a class="btn btn-primary" href="#directory">See the Directory</a></div>
+    </article>
+    <article class="cs" aria-roledescription="slide" aria-label="3 of 4">
+      <img class="cs-bg" src="slide-shades-of-beauty.webp" alt="" loading="lazy" decoding="async">
+      <div class="cs-body"><span class="cs-k">03 · Meet</span><h2>Meet Local Entrepreneurs</h2><p>Discover their stories, explore their services and connect directly.</p><a class="btn btn-primary" href="#team">Meet the Team</a></div>
+    </article>
+    <article class="cs cs--grad" aria-roledescription="slide" aria-label="4 of 4">
+      <div class="cs-body"><span class="cs-k">04 · Featured</span><h2>Explore Our Featured Store</h2><p>Our first featured local online store is coming soon.</p><a class="btn btn-navy" href="#store">Featured Local Store</a></div>
+    </article>
+  </div>
+  <button class="cs-nav cs-prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button class="cs-nav cs-next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+  <div class="cs-dots" role="tablist" aria-label="Choose slide"></div>
 </section>
 
 <!-- ================= ABOUT ================= -->
@@ -116,7 +160,11 @@
   </div>
 </section>
 
-<!-- ================= TEAM ================= -->
+<!-- ================= TEAM =================
+     Naya member add karne ke liye neeche koi bhi <article class="tm"> copy karein.
+     Photo badalne ke liye <img> ka src badlein (Iman ka placeholder .tm-avatar hai —
+     us poore <div class="tm-avatar"> ko <img src="iman-fatima.webp" alt="Iman Fatima" loading="lazy"> se replace kar dein).
+============================================================== -->
 <section id="team">
   <div class="container">
     <div class="section-head center reveal">
@@ -124,45 +172,30 @@
       <h2 class="section-title">The people behind <span class="hl">MZG Connect</span></h2>
       <p class="section-sub">A small, committed team turning the Digital Muzaffargarh vision into real digital work.</p>
     </div>
-    <div class="team-grid">
-      <!-- Founder -->
-      <article class="member reveal">
-        <div class="ph"><img src="mudassir-altaf.webp" alt="Mudassir Altaf Sir" loading="lazy"><span class="role founder-role">Founder</span></div>
-        <div class="body">
-          <h3>Mudassir Altaf Sir</h3>
-          <div class="desig">Founder — Digital Muzaffargarh Initiative</div>
-          <p class="intro">Founder of the Digital Muzaffargarh Initiative, leading the vision of free digital skills and practical learning for the youth of Muzaffargarh.</p>
-          <h4>Skills</h4>
-          <div class="tags"><span class="tag">Digital Skills Training</span><span class="tag">Mentorship</span><span class="tag">Community Building</span></div>
-          <h4>Responsibilities</h4>
-          <ul><li>Vision &amp; direction of the initiative</li><li>Guiding and mentoring the team</li><li>Building the youth learning chain</li></ul>
-        </div>
+
+    <div class="team-founder reveal">
+      <article class="tm tm--founder">
+        <div class="tm-photo"><img src="mudassir-altaf.webp" alt="Mudassir Altaf Sir, Founder" loading="lazy"></div>
+        <h3>Mudassir Altaf Sir</h3>
+        <span class="tm-role">Founder</span>
       </article>
-      <!-- Anam Majid -->
-      <article class="member reveal d1">
-        <div class="ph"><img src="anam-majid.webp" alt="Anam Majid" loading="lazy"><span class="role">Team Member</span></div>
-        <div class="body">
-          <h3>Anam Majid</h3>
-          <div class="desig">Team Member</div>
-          <p class="intro">Freelancer and digital services professional from Muzaffargarh, contributing design and digital skills to the MZG Connect team.</p>
-          <h4>Skills</h4>
-          <div class="tags"><span class="tag">CV &amp; Resume Design</span><span class="tag">LinkedIn Optimization</span><span class="tag">Canva Design</span><span class="tag">MS Office</span><span class="tag">AI Tools Training</span></div>
-          <h4>Responsibilities</h4>
-          <div class="tags"><span class="tag pending">To be updated</span></div>
-        </div>
+    </div>
+
+    <div class="team-row">
+      <article class="tm reveal d1">
+        <div class="tm-photo"><img src="anam-majid.webp" alt="Anam Majid" loading="lazy"></div>
+        <h3>Anam Majid</h3>
+        <span class="tm-role">Team Member</span>
       </article>
-      <!-- Maryam Gull -->
-      <article class="member reveal d2">
-        <div class="ph"><img src="maryam-gull.webp" alt="Maryam Gull" loading="lazy"><span class="role">Team Member</span></div>
-        <div class="body">
-          <h3>Maryam Gull</h3>
-          <div class="desig">Team Member</div>
-          <p class="intro">Team member at MZG Connect, contributing to the Digital Muzaffargarh Initiative and its projects.</p>
-          <h4>Skills</h4>
-          <div class="tags"><span class="tag pending">To be updated</span></div>
-          <h4>Responsibilities</h4>
-          <div class="tags"><span class="tag pending">To be updated</span></div>
-        </div>
+      <article class="tm reveal d2">
+        <div class="tm-photo"><img src="maryam-gull.webp" alt="Maryam Gull" loading="lazy"></div>
+        <h3>Maryam Gull</h3>
+        <span class="tm-role">Team Member</span>
+      </article>
+      <article class="tm reveal d3">
+        <div class="tm-photo"><div class="tm-avatar" role="img" aria-label="Iman Fatima — photo coming soon">I</div></div>
+        <h3>Iman Fatima</h3>
+        <span class="tm-role">Team Member</span>
       </article>
     </div>
   </div>
@@ -186,6 +219,35 @@
   </div>
 </section>
 
+<!-- ================= BUSINESS DIRECTORY (data: businesses-data.js) ================= -->
+<section class="bg-soft" id="directory">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Explore Businesses</span>
+      <h2 class="section-title">Local businesses of <span class="hl">Muzaffargarh</span></h2>
+      <p class="section-sub">Discover local shops and services, then call or message them directly. Search by name, category or product.</p>
+    </div>
+    <div class="dir-search"><input id="dirSearch" type="search" placeholder="Search local businesses in Muzaffargarh..." aria-label="Filter businesses" autocomplete="off"><span class="dir-count" id="dirCount" aria-live="polite"></span></div>
+    <div class="biz-grid" id="bizGrid"><noscript><div class="empty">Please enable JavaScript to view the business directory.</div></noscript></div>
+    <p class="biz-empty" id="bizEmpty" hidden>No business matched your search. Try another word, like “pharmacy”, “cake” or “salon”.</p>
+  </div>
+</section>
+
+<!-- ================= FEATURED LOCAL STORE ================= -->
+<section id="store">
+  <div class="container">
+    <div class="store-card reveal" id="storeCard">
+      <div class="store-media" id="storeMedia"></div>
+      <div class="store-copy">
+        <span class="eyebrow">Featured Local Store</span>
+        <h2 class="section-title" id="storeName">Featured Local Store</h2>
+        <p id="storeIntro"></p>
+        <a class="btn btn-primary" id="storeBtn" href="#contact" target="_blank" rel="noopener">Visit Online Store</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= BUSINESS CONNECT ================= -->
 <section id="business">
   <div class="container biz-wrap">
@@ -201,14 +263,14 @@
       <a href="#contact" class="btn btn-primary" data-topic="Get Featured for Free">Get Featured for Free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
     <div class="dir-card reveal d1">
-      <div class="dir-head"><b>Business Directory</b><span class="count">Opening soon</span></div>
-      <div class="dir-cols"><span>Business</span><span>Location</span><span>Services</span></div>
+      <div class="dir-head"><b>Business Directory</b><span class="count">Now live</span></div>
       <div class="dir-empty">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg></div>
-        <h4>Be among the first featured businesses</h4>
-        <p>Our directory of Muzaffargarh businesses and institutes is being built. Each listing will include:</p>
-        <div class="dir-fields tags"><span class="tag">Business name</span><span class="tag">Logo</span><span class="tag">Location</span><span class="tag">Services</span><span class="tag">Contact</span><span class="tag">Social links</span></div>
-        <a href="#contact" class="btn btn-navy btn-sm" data-topic="Get Featured for Free">Submit your business</a>
+        <h4>Our first featured businesses are listed</h4>
+        <p>Browse the directory, or submit your own business to be featured. Each listing can include:</p>
+        <div class="dir-fields tags"><span class="tag">Business name</span><span class="tag">Photo</span><span class="tag">Location</span><span class="tag">Services</span><span class="tag">Contact</span></div>
+        <a href="#directory" class="btn btn-navy btn-sm">Browse businesses</a>
+        <a href="#contact" class="btn btn-outline btn-sm" data-topic="Get Featured for Free">Submit your business</a>
       </div>
     </div>
   </div>
@@ -275,7 +337,7 @@
       </div>
       <div>
         <h4>Explore</h4>
-        <ul><li><a href="#about">About Us</a></li><li><a href="#team">Our Team</a></li><li><a href="#projects">Our Projects</a></li><li><a href="#business">Business Connect</a></li><li><a href="#mission">Our Mission</a></li></ul>
+        <ul><li><a href="#directory">Businesses</a></li><li><a href="#store">Featured Store</a></li><li><a href="#about">About Us</a></li><li><a href="#team">Our Team</a></li><li><a href="#projects">Our Projects</a></li><li><a href="#business">Business Connect</a></li><li><a href="#mission">Our Mission</a></li></ul>
       </div>
       <div>
         <h4>Connect</h4>
@@ -283,12 +345,43 @@
       </div>
     </div>
     <div class="f-bottom"><span>© <span class="year"></span> MZG Connect · Digital Muzaffargarh Initiative</span><span>Made with care in Muzaffargarh</span></div>
+    <p class="dev-credit">Developed by Anam Majid</p>
   </div>
 </footer>
+
+<!-- ================= BUSINESS DETAILS MODAL ================= -->
+<div class="bm" id="bizModal" role="dialog" aria-modal="true" aria-labelledby="bmName" hidden>
+  <div class="bm-box">
+    <button class="bm-x" type="button" aria-label="Close details">&times;</button>
+    <div class="bm-photo"></div>
+    <div class="bm-body">
+      <span class="bm-cat" id="bmCat"></span>
+      <h3 id="bmName"></h3>
+      <p id="bmDesc"></p>
+      <ul class="bm-list" id="bmList"></ul>
+      <div class="bm-actions" id="bmActions"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= WHATSAPP: floating icon + popup ================= -->
+<aside class="wa-pop" id="waPop" role="dialog" aria-labelledby="waTitle" hidden>
+  <button class="wa-x" type="button" aria-label="Close">&times;</button>
+  <b id="waTitle">MZG Connect</b>
+  <p>Looking for a local business in Muzaffargarh? We’re here to help you connect!</p>
+  <a class="btn btn-primary btn-sm" id="waChat" href="https://wa.me/923168687805" target="_blank" rel="noopener">Chat with MZG Connect</a>
+</aside>
+<a class="wa-fab" id="waFab" href="https://wa.me/923168687805" target="_blank" rel="noopener" aria-label="Chat with MZG Connect on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.38 4 15.02c0 2.12.55 4.18 1.6 6L4 28l7.17-1.88a12.02 12.02 0 0 0 4.87 1.02h.01C22.68 27.14 28 21.76 28 15.12 28 8.38 22.68 3 16.04 3Zm0 21.98h-.01a9.97 9.97 0 0 1-5.08-1.39l-.36-.22-4.25 1.12 1.14-4.14-.24-.38a9.9 9.9 0 0 1-1.52-5.27c0-5.5 4.5-9.98 10.04-9.98a10 10 0 0 1 9.98 10.06c0 5.5-4.48 9.2-9.7 10.2Zm5.5-7.47c-.3-.15-1.78-.88-2.05-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5a9.1 9.1 0 0 1-1.68-2.1c-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.64-.93-2.25-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.69.62.7.22 1.35.2 1.86.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35Z"/></svg>
+</a>
 
 <script src="projects-data.js"></script>
 <script src="components.js"></script>
 <script src="main.js"></script>
+<script src="businesses-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="upgrade.js" defer></script>
 <script>
   /* "Get Featured" buttons pre-select the form topic */
   document.querySelectorAll("[data-topic]").forEach(function (b) {
