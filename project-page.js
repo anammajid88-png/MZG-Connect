@@ -27,7 +27,7 @@
   const actions = [
     has(links.demo) ? `<a class="btn btn-primary" href="${esc(links.demo)}" target="_blank" rel="noopener">Live Demo ${ICONS.external}</a>` : "",
     has(links.github) ? `<a class="btn btn-outline" href="${esc(links.github)}" target="_blank" rel="noopener">${ICONS.github} GitHub</a>` : "",
-    has(links.portfolio) ? `<a class="btn btn-outline" href="${esc(links.portfolio)}" target="_blank" rel="noopener">${ICONS.folder} Portfolio</a>` : ""
+    has(links.portfolio) ? `<a class="btn btn-outline" href="${esc(links.portfolio)}" target="_blank" rel="noopener">${ICONS.folder} Interactive Presentation</a>` : ""
   ].join("");
 
   /* ----- Main sections (only if data exists) ----- */

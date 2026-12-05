@@ -1,3 +1,15 @@
+# MZG Connect — Alizay Baking project update
+
+The featured **LMS Al-Madaris** entry has been replaced with **Alizay Baking**.
+The interactive presentation and its assets are included in `alizay-baking/`.
+The project detail page links to it using the **Interactive Presentation** button.
+
+**Important project status:** the supplied presentation describes the WordPress site as developed and tested locally in LocalWP. It also identifies public hosting, payment gateway setup, and working form/newsletter delivery as future work. The MZG Connect project page therefore does not claim that Alizay Baking is publicly live.
+
+To preview locally, open `index.html` in a browser. For Vercel, upload/deploy the contents of this folder as the project root, preserving all subfolders and file paths.
+
+---
+
 # MZG Connect Website — Projects Guide
 
 **Connecting Ideas. Creating Digital Impact.** · Digital Muzaffargarh Initiative
